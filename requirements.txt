@@ -1,0 +1,20 @@
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.40
+requests>=2.31.0
+nltk>=3.8.1
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+matplotlib>=3.7.0
+plotly>=5.18.0
+streamlit>=1.32.0
+joblib>=1.3.0
+scipy>=1.11.0
+
+# Required for lstm_model.py (research extension: sequence-model baseline).
+# CPU build is sufficient for this dataset size — no GPU needed.
+# Install with: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+
+# Optional (only needed if SENTIMENT_ENGINE=finbert in src/config.py)
+# transformers>=4.38.0
