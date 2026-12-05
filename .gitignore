@@ -1,28 +1,28 @@
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
 
-# Virtual Environment
+# Virtual environments
 venv/
 .venv/
 
-# macOS
+# macOS / editor files
 .DS_Store
-
-# VS Code
+._*
 .vscode/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# Models
-models/*.pkl
-
-# Database
-database/*.db
-
-# Environment Variables
+# Secrets and local configuration
 .env
+.env.*
+!.env.example
+
+# Local SQLite database (recreated by the pipeline)
+database/*.db
 
 # Logs
 *.log
+
+# Keep trained .joblib models in Git for reproducible dashboard demos.
+# Ignore only temporary model artifacts if needed.
